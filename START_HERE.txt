@@ -1,0 +1,12 @@
+MY OWN AI v12
+=============
+
+Build without Android Studio:
+1) Install JDK 17 + Android SDK.
+2) Install Gradle 8.10.2 once.
+3) Double-click build-apk.bat.
+4) APK appears at:
+   app\build\outputs\apk\debug\app-debug.apk
+
+The app includes manual Online/Offline mode, web search, Supabase, local image
+fallback, SVG, and model import scaffolding.
